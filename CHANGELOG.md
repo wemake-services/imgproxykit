@@ -7,8 +7,7 @@ all the things without any notices.
 After `Development Status :: 4 - Beta` we will still break things
 but with a deprecation period.
 
-
-## 0.7.0 WIP
+## 0.7.0
 
 ### Features
 
@@ -34,7 +33,6 @@ but with a deprecation period.
   `imgproxykit.keyword_options` to `imgproxykit.transform`.
   Update imports to use the new module; `imgproxykit.keyword_options`
   has been removed, #138
-
 
 ## 0.6.0
 
