@@ -90,7 +90,7 @@ djangorestframework-stubs = "^3.18"
 pytest-django = ">=4.12,<5"
 
 # FastAPI test application server:
-uvicorn = "^0.54"
+uvicorn = "^0.55"
 
 [tool.poetry.group.docs]
 optional = true
