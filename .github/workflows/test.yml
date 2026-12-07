@@ -50,7 +50,7 @@ jobs:
 
     - name: Find code used only by tests
       if: matrix.python-version == '3.12'
-      uses: milssky/ghostrefs@075a623f2fe0c0ed7548c53800481c34450b42d8  # v0.1.0
+      uses: milssky/ghostrefs@4903efb32b8e9828fe60e166c9f5d227aee922e9  # v0.1.0
       with:
         source: imgproxykit
         tests: tests
