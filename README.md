@@ -26,7 +26,7 @@
 - [x] Immutable, reusable transforms combining typed options and scalar arguments
 - [x] Variants: generate multiple image URLs from a reusable set of transforms
 - [x] Support for named presets configured on your `imgproxy` server
-- [x] `Django`, `Django Modern REST`, `Django REST Framework`, `FastAPI`, `Litestar` integration
+- [x] `Django`, `Django Modern REST`, `Django Ninja`, `Django REST Framework`, `FastAPI`, `Litestar` integration
 
 ---------
 
@@ -41,8 +41,9 @@ pip install imgproxykit
 
 There are several included extras:
 
-- `'imgproxykit[django]'` provides [Django](https://imgproxykit.readthedocs.io/en/latest/pages/integrations/django.html)
-  and [Django-Modern-REST](https://imgproxykit.readthedocs.io/en/latest/pages/integrations/dmr.html)
+- `'imgproxykit[django]'` provides [Django](https://imgproxykit.readthedocs.io/en/latest/pages/integrations/django.html),
+  [Django-Modern-REST](https://imgproxykit.readthedocs.io/en/latest/pages/integrations/dmr.html),
+  and [Django Ninja](https://imgproxykit.readthedocs.io/en/latest/pages/integrations/ninja.html)
   integrations with shortcuts, template tags, and client configuration through Django settings
 - `'imgproxykit[drf]'` provides [Django REST Framework integration](https://imgproxykit.readthedocs.io/en/latest/pages/integrations/drf.html)
   with serializer fields for image URLs and named variants
