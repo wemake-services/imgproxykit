@@ -91,6 +91,7 @@ nitpick_ignore = [
     ('py:param', 'VariantSet'),
     # External types without local documentation targets.
     (_PY_CLASS, '_typeshed.DataclassInstance'),
+    (_PY_CLASS, 'DataclassInstance'),
     (_PY_CLASS, 'collections.abc.Mapping'),
     (_PY_CLASS, 'collections.abc.Callable'),
     (_PY_CLASS, 'collections.abc.Awaitable'),
