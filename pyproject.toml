@@ -85,6 +85,7 @@ zapros = ">=0.27.0,<0.28"
 
 # Django integration typing and tests:
 django-modern-rest = { version = ">=0.17.0,<0.18", extras = [ "pydantic" ] }
+django-ninja = ">=1.8,<2"
 django-stubs = "^6.1"
 djangorestframework-stubs = "^3.18"
 pytest-django = ">=4.12,<5"

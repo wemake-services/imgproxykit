@@ -127,6 +127,8 @@ Integrations
 
     * :doc:`Django Modern REST <pages/integrations/dmr>` — URLs and variants in typed responses.
 
+    * :doc:`Django Ninja <pages/integrations/ninja>` — URLs and variants in typed response schemas.
+
     * :doc:`Django REST Framework <pages/integrations/drf>` — read-only serializer fields.
 
     * :doc:`FastAPI <pages/integrations/fastapi>` — client registration and dependency injection.
@@ -163,6 +165,7 @@ Integrations
 
     pages/integrations/django
     pages/integrations/dmr
+    pages/integrations/ninja
     pages/integrations/drf
     pages/integrations/fastapi
     pages/integrations/litestar

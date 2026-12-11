@@ -11,6 +11,8 @@ but with a deprecation period.
 
 ### Features
 
+- Added a Django Ninja integration guide with examples and tests for
+  returning image URLs and variants from response schemas, #166
 - Added `Client(only_presets=True)` to generate URLs for servers running
   with `IMGPROXY_ONLY_PRESETS`. Accepts `Preset` options with an optional
   `Format`, serialized as a source suffix. Also available in Django client
