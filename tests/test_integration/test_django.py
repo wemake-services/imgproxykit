@@ -9,13 +9,14 @@ except ImportError:  # pragma: no cover
 from http import HTTPStatus
 
 from django.test import Client
+from django.urls import reverse
 from pytest_django.asserts import assertContains
 
 
 def test_image_page(client: Client) -> None:
     """Render image URLs using configured transforms and variants."""
     response = client.get(
-        '/images/',
+        reverse('django_images'),
         {'source': 'https://example.com/photo.jpg'},
     )
 

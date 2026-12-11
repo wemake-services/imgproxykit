@@ -36,7 +36,8 @@ In your Django Ninja project, install imgproxykit with Django support:
       pip install 'imgproxykit[django]'
 
 The integration uses the Django shortcuts directly. No Django Ninja-specific
-plugin or addition to ``INSTALLED_APPS`` is required.
+plugin or addition to ``INSTALLED_APPS`` is required. Django Ninja must be
+installed separately.
 
 Configuration
 -------------
@@ -110,6 +111,19 @@ to generate several URLs for the same source:
               a dictionary, even when configured with a dataclass class.
            3. Build the response schema from the generated dictionary.
 
+    .. tab-item:: Mapping
+
+        Pass a mapping of names and transformations directly:
+
+        .. literalinclude:: /examples/integrations/ninja/mapping_variants.py
+           :language: python
+
+        .. code-annotations::
+
+           1. Declare the expected variant names in the response schema.
+           2. Map variant names to their transformations.
+           3. Build the response schema from the generated dictionary.
+
     .. tab-item:: Dataclass
 
         Pass a dataclass class to get an instance with typed URL fields:
@@ -145,18 +159,7 @@ model file field, such as ``product.image``.
     resolver returns an empty string as it is, but a model file field without
     an associated file raises ``ValueError``.
     Check for an associated file before calling a shortcut if the image
-    is optional. In a ``Schema``, do this in a ``resolve_<field>`` method:
-
-    .. code-block:: python
-
-        class ProductOut(Schema):
-            image: str | None
-
-            @staticmethod
-            def resolve_image(obj: Product) -> str | None:
-                if not obj.image:
-                    return None
-                return imgproxy_url(obj.image, 'thumbnail')
+    is optional.
 
 Next steps
 ----------

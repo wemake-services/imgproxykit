@@ -1,10 +1,11 @@
 from django.urls import path
 
-from test_apps.django.server import views
-from test_apps.django.server.api import api
+from test_apps.django.server.views.django import django_images
+from test_apps.django.server.views.drf import drf_images
+from test_apps.django.server.views.ninja import ninja_api
 
 urlpatterns = [
-    path('images/', views.django_images, name='images'),
-    path('api/images/', views.drf_images, name='api_images'),  # ty: ignore[no-matching-overload]
-    path('ninja/', api.urls),
+    path('django/', django_images, name='django_images'),
+    path('drf/', drf_images, name='drf_images'),  # ty: ignore[no-matching-overload]
+    path('ninja/', ninja_api.urls),
 ]
