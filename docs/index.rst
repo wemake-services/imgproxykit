@@ -165,8 +165,8 @@ Integrations
 
     pages/integrations/django
     pages/integrations/dmr
-    pages/integrations/ninja
     pages/integrations/drf
+    pages/integrations/ninja
     pages/integrations/fastapi
     pages/integrations/litestar
 

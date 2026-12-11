@@ -241,7 +241,7 @@ Next steps
 * `Django on GitHub <https://github.com/django/django>`__
   provides the source code, issues, and contribution guide.
 * :doc:`dmr` returns image URLs and variants from typed controllers.
-* :doc:`ninja` returns image URLs and variants from typed response schemas.
 * :doc:`drf` returns image URLs and variants from serializer fields.
+* :doc:`ninja` returns image URLs and variants from typed response schemas.
 * :doc:`../api-reference/django` documents the client, URL generation functions,
   source resolution, and settings.

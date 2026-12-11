@@ -17,16 +17,12 @@ async def test_image_url(fastapi_client: zapros.AsyncClient) -> None:
     """Return a signed image URL through the FastAPI integration."""
     response = await fastapi_client.get(
         '/images',
-        params={'source': 's3://images/photo.jpg'},
+        params={'source': 'https://example.com/photo.jpg'},
     )
 
     assert response.status == HTTPStatus.OK
     assert response.json == snapshot({
-        'url': (
-            'http://localhost:10002/'
-            'wWaQL2fIdx4tC8NALpxilcq2Kfv24AxRiRQB60l_bHE/'
-            'format:webp/width:640/czM6Ly9pbWFnZXMvcGhvdG8uanBn'
-        ),
+        'url': 'http://localhost:10002/IHhS1cd4Wr2Z0ONyweQdAiGwJcX-QXOjlAveLw-ZXZc/format:webp/width:640/aHR0cHM6Ly9leGFtcGxlLmNvbS9waG90by5qcGc'
     })
 
 
@@ -35,21 +31,13 @@ async def test_image_variants(fastapi_client: zapros.AsyncClient) -> None:
     """Serialize dataclass variants through a Pydantic response DTO."""
     response = await fastapi_client.get(
         '/images/variants',
-        params={'source': 's3://images/photo.jpg'},
+        params={'source': 'https://example.com/photo.jpg'},
     )
 
     assert response.status == HTTPStatus.OK
     assert response.json == snapshot({
         'images': {
-            'thumbnail': (
-                'http://localhost:10002/'
-                'eMwawA59uE4G9Po9oBnS-6Dxr6U95oz7oEUp5YAnFBY/'
-                'format:webp/width:320/czM6Ly9pbWFnZXMvcGhvdG8uanBn'
-            ),
-            'preview': (
-                'http://localhost:10002/'
-                'wWaQL2fIdx4tC8NALpxilcq2Kfv24AxRiRQB60l_bHE/'
-                'format:webp/width:640/czM6Ly9pbWFnZXMvcGhvdG8uanBn'
-            ),
-        },
+            'thumbnail': 'http://localhost:10002/1SDUXnn1BVHu6Ixcmy_GJWKI2_Lfizy_ycJYFQayaWA/format:webp/width:320/aHR0cHM6Ly9leGFtcGxlLmNvbS9waG90by5qcGc',
+            'preview': 'http://localhost:10002/IHhS1cd4Wr2Z0ONyweQdAiGwJcX-QXOjlAveLw-ZXZc/format:webp/width:640/aHR0cHM6Ly9leGFtcGxlLmNvbS9waG90by5qcGc',
+        }
     })

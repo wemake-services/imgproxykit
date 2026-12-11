@@ -3570,4 +3570,4 @@ litestar = ["litestar"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4"
-content-hash = "1459ff04bed91bbcf1e5f71af9118fefa03203c9c91281d213eda1cf04f94246"
+content-hash = "de53250326fecfb9508266af9238618d608c155df89ed125990b5e69ecd4430d"
