@@ -1105,14 +1105,14 @@ files = [
 
 [[package]]
 name = "inline-snapshot"
-version = "0.37.0"
+version = "0.37.1"
 description = "golden master/snapshot/approval testing library which puts the values right into your source code"
 optional = false
 python-versions = ">=3.9"
 groups = ["dev"]
 files = [
-    {file = "inline_snapshot-0.37.0-py3-none-any.whl", hash = "sha256:c2c7c48d102abb1cd3465469cddcb5e167b0ea89e17ad47ea545d003c3c30eb1"},
-    {file = "inline_snapshot-0.37.0.tar.gz", hash = "sha256:9de2ef1a246ee0af9b2c7d12bd14ad5a5977b8897c4d5f94e7f6251ab5196f1b"},
+    {file = "inline_snapshot-0.37.1-py3-none-any.whl", hash = "sha256:c542ee3898af20dc2fbccaa20f35d40739a2ddad54af221f2df7d039b09fc4de"},
+    {file = "inline_snapshot-0.37.1.tar.gz", hash = "sha256:3d6100f967b5004d7969ca455abeeb1e86c24cded1aa3767a01537e4df1b75e0"},
 ]
 
 [package.dependencies]
@@ -3570,4 +3570,4 @@ litestar = ["litestar"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4"
-content-hash = "95b9e561cf3283ca8537a9f7d0951034888a291b1703723e9254f51d98dfa2d6"
+content-hash = "5386cd300c10dbd2143cb7faf3feedf082585705f3f02ab0e47590bffc2b504f"
