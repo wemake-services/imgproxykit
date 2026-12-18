@@ -13,6 +13,7 @@ but with a deprecation period.
 
 - Added a Django Ninja integration guide with examples and tests for
   returning image URLs and variants from response schemas, #166
+- Improve docs, #177
 
 ## 0.7.0
 

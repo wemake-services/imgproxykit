@@ -9,6 +9,7 @@ Scalar keyword arguments
 
 .. autoclass:: imgproxykit.transform.KeywordOptions
    :members:
+   :undoc-members:
 
 Keyword option resolver
 -----------------------
