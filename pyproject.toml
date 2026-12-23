@@ -64,7 +64,7 @@ pyrefly = ">=1.5.3,<2"
 pyright = ">=1.1,<2"
 # TODO: relax the pin after a stable `ty` release:
 ty = "==1.4.0"
-types-docutils = ">=0.23.1.20261212,<0.24"
+types-docutils = ">=0.23.1.20261215,<0.24"
 
 # Unit tests, snapshots, and coverage:
 covdefaults = "^2.3"
