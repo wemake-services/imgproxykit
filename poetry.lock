@@ -3300,14 +3300,14 @@ files = [
 
 [[package]]
 name = "types-docutils"
-version = "0.23.1.20261212"
+version = "0.23.1.20261215"
 description = "Typing stubs for docutils"
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "types_docutils-0.23.1.20261212-py3-none-any.whl", hash = "sha256:51200f0f2212509fd6d72c2036ef263f90a8d347817f94388b8e962148651e0f"},
-    {file = "types_docutils-0.23.1.20261212.tar.gz", hash = "sha256:fe4419dd46dd6887ee2c4e9f2aee4fcfb50c02a90dafc5aa0e8ba3dcfa0d183f"},
+    {file = "types_docutils-0.23.1.20261215-py3-none-any.whl", hash = "sha256:6c14e162fdaf557c940bf129fab8a6fc3b132ae2a26f1a9b285cd35e5e052f7f"},
+    {file = "types_docutils-0.23.1.20261215.tar.gz", hash = "sha256:49289b22a6ac67f6838434afab37ea13ddd321b065e44ce11ab072f126253aec"},
 ]
 
 [[package]]
@@ -3570,4 +3570,4 @@ litestar = ["litestar"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4"
-content-hash = "490c788630057ac64b1d861a422d8e22254d303a631a9627079cc6b0a1bb3397"
+content-hash = "fc1c6503b14921076dcb5fe84bbb90eba8f76f7f5082ee4fd0e19a8861fd5ec5"
