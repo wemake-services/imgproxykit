@@ -81,7 +81,7 @@ pillow = ">=13.0.0,<14"
 pyyaml = ">=6.0.5,<7"
 testcontainers = ">=4.15,<5"
 types-pyyaml = ">=6.0.12.20261216,<7"
-zapros = ">=0.27.0,<0.28"
+zapros = ">=0.29.0,<0.30"
 
 # Django integration typing and tests:
 django-modern-rest = { version = ">=0.17.0,<0.18", extras = [ "pydantic" ] }
