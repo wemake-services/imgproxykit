@@ -3537,14 +3537,14 @@ dev = ["pytest", "setuptools"]
 
 [[package]]
 name = "zapros"
-version = "0.27.0"
+version = "0.29.0"
 description = "Modern and extensible HTTP client for Python."
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "zapros-0.27.0-py3-none-any.whl", hash = "sha256:0f778de8b1d3a39c8ffa8c5e03057d1fdb2b45da144565e90fe953c70c92c133"},
-    {file = "zapros-0.27.0.tar.gz", hash = "sha256:4c3eff76c088e9c04895d23272f0b3d1e4a0423a4d70cdba1f55f490a8d7861f"},
+    {file = "zapros-0.29.0-py3-none-any.whl", hash = "sha256:0a3e800185f977a613c9bff3c8def334d81ff1e425354c07e5c8a1239e1b85d8"},
+    {file = "zapros-0.29.0.tar.gz", hash = "sha256:4a6db9a4daf1ac787502e18562f4262cef6d50d66cd478666f4cd7b019799b6d"},
 ]
 
 [package.dependencies]
@@ -3559,7 +3559,7 @@ http2 = ["anyio (>=4.5.0)", "h2 (>=4.3.0)"]
 pyreqwest = ["pyreqwest ; python_version >= \"3.11\" and python_version < \"3.15\""]
 socks = ["socksio (>=1.0.0)"]
 websocket = ["wsproto (>=1.2.0)"]
-zstd = ["zstandard (>=0.18.0)"]
+zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
 
 [extras]
 django = ["django"]
@@ -3570,4 +3570,4 @@ litestar = ["litestar"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4"
-content-hash = "b304ac1a3ed42a8517f762763f15012b6595316fea7f2015b2549300a726f760"
+content-hash = "98473ac331b4bcf9de53b0f3b53432cdcdaae36ddac562c08b07dbe875e7c2d6"
