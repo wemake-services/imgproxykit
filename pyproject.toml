@@ -59,7 +59,7 @@ slotscheck = ">=0.19,<0.22"
 wemake-python-styleguide = "^1.9"
 
 # Static type checking:
-mypy = "^2.4"
+mypy = "^2.5"
 pyrefly = ">=1.5.3,<2"
 pyright = ">=1.1,<2"
 # TODO: relax the pin after a stable `ty` release:
