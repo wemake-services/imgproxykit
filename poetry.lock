@@ -2909,14 +2909,14 @@ test = ["defusedxml (>=0.7.1)"]
 
 [[package]]
 name = "sphinx-autodoc-typehints"
-version = "3.17.12"
+version = "3.17.13"
 description = "Render Python type hints in Sphinx autodoc documentation"
 optional = false
 python-versions = ">=3.12"
 groups = ["docs"]
 files = [
-    {file = "sphinx_autodoc_typehints-3.17.12-py3-none-any.whl", hash = "sha256:92a538584bfbf828922178ce840a09a1f7d459987b91326d062a2649c1c39087"},
-    {file = "sphinx_autodoc_typehints-3.17.12.tar.gz", hash = "sha256:453eb6a6b56918b1c7c6b13cafab5dd9293cbb9e93895859e068a29e48a85a04"},
+    {file = "sphinx_autodoc_typehints-3.17.13-py3-none-any.whl", hash = "sha256:150bc29b112529e880c6fd1ffc73077e4fbb53901d38e63ed0f62bf4b010cdef"},
+    {file = "sphinx_autodoc_typehints-3.17.13.tar.gz", hash = "sha256:04bb81a72817a11d58372d13dc239e60e89eb229d0a45e07d878099c4e2baa2e"},
 ]
 
 [package.dependencies]
