@@ -80,7 +80,7 @@ time-machine = ">=3.6,<4"
 pillow = ">=13.0.0,<14"
 pyyaml = ">=6.0.5,<7"
 testcontainers = ">=4.16.0,<5"
-types-pyyaml = ">=6.0.12.20261220,<7"
+types-pyyaml = ">=6.0.12.20261223,<7"
 zapros = ">=0.30.0,<0.31"
 
 # Django integration typing and tests:
