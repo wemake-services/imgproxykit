@@ -3528,14 +3528,14 @@ dev = ["pytest", "setuptools"]
 
 [[package]]
 name = "zapros"
-version = "0.29.0"
+version = "0.30.0"
 description = "Modern and extensible HTTP client for Python."
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "zapros-0.29.0-py3-none-any.whl", hash = "sha256:0a3e800185f977a613c9bff3c8def334d81ff1e425354c07e5c8a1239e1b85d8"},
-    {file = "zapros-0.29.0.tar.gz", hash = "sha256:4a6db9a4daf1ac787502e18562f4262cef6d50d66cd478666f4cd7b019799b6d"},
+    {file = "zapros-0.30.0-py3-none-any.whl", hash = "sha256:da7ac8fcac6e3257b2335bc1053f01314e213872b4190db8569b2fe6a971a051"},
+    {file = "zapros-0.30.0.tar.gz", hash = "sha256:f787c024c4a5b81eb0ebc05552bdd12fcaae284c84f7c98d2495a55477ce3b97"},
 ]
 
 [package.dependencies]
@@ -3561,4 +3561,4 @@ litestar = ["litestar"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4"
-content-hash = "2eb5e8d1083ebf0f6ce6487f34296368cfb4af08daa486fffaa5d816291519f1"
+content-hash = "959323b773370e96043844f8aab96c20037d38973b7d0d1c13f8795294c61fd6"
